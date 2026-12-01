@@ -352,6 +352,21 @@ const websites = {
     desktop: "assets/sites/foour-desktop.png",
     mobile: "assets/sites/foour-mobile.png",
   },
+  matriculas: {
+    type: "Campanha educacional & experiência interativa",
+    name: "Matrículas 2027 · Colégio Viva",
+    description:
+      "Uma campanha que convida alunos a imaginar suas profissões futuras. O site reúne essas histórias, abre a participação do público e recebe contatos de famílias interessadas em matrícula.",
+    points: [
+      "Campanha e histórias dos alunos",
+      "Cadastro para participar da experiência",
+      "Contato para matrículas 2027",
+    ],
+    url: "https://matriculas2027.pages.dev/",
+    shortUrl: "matriculas2027.pages.dev",
+    desktop: "assets/sites/matriculas-2027-desktop.png",
+    mobile: "assets/sites/matriculas-2027-mobile.png",
+  },
 };
 
 const motionAllowed = !window.matchMedia("(prefers-reduced-motion: reduce)")

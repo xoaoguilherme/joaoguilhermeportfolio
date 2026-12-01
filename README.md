@@ -25,7 +25,7 @@ Conecte este repositório ao Cloudflare Pages usando a branch `main`, comando de
 - O perfil FanFest usa as cinco artes de `materiais/fanfest/` na ordem `1.jpg` a `5.jpg`, sem Stories.
 - Sites publicados: `links dos sites que fiz.txt`.
 - Retrato e imagens de ABC da Construção, ECLUB e Aposte em Você: extraídos do portfólio anterior do proprietário.
-- Prévias desktop e celular dos três sites: capturas das versões publicadas em 6 de novembro de 2026. Atualize as capturas em `assets/sites/` se esses sites mudarem.
+- Prévias desktop e celular dos três sites anteriores: capturas das versões publicadas em 6 de novembro de 2026. As prévias de Matrículas 2027 foram capturadas em 1º de dezembro de 2026. Atualize as capturas em `assets/sites/` se esses sites mudarem.
 - Ilustrações 3D da abertura em `assets/hero/`: imagens conceituais geradas para representar criação, conteúdo social e sites. As telas não mostram projetos reais.
 
 O portfólio anterior marca alguns indicadores de campanhas como **ilustrativos**. Esses números não foram reproduzidos aqui como resultados reais. Os vídeos usados nos perfis navegáveis preservam a resolução dos melhores arquivos disponíveis em `materiais/`.
