@@ -363,7 +363,7 @@ const websites = {
       "Contato para matrículas 2027",
     ],
     url: "https://matriculas2027.pages.dev/",
-    shortUrl: "matriculas2027.pages.dev",
+    shortUrl: "www.matriculas2027.com.br",
     desktop: "assets/sites/matriculas-2027-desktop.png",
     mobile: "assets/sites/matriculas-2027-mobile.png",
   },
@@ -862,7 +862,7 @@ document.querySelector(".sites-tabs").addEventListener("keydown", (event) => {
 });
 
 window.matchMedia("(max-width: 600px)").addEventListener("change", (event) => {
-  if (event.matches) selectWebsite("buscador", false);
+  if (event.matches) selectWebsite("matriculas", false);
 });
 
 const header = document.querySelector(".site-header");

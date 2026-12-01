@@ -9,8 +9,8 @@
       content="Portfólio de João Guilherme: direção criativa, campanhas, conteúdo audiovisual e experiências digitais."
     />
     <title>João Guilherme — Estratégia, criação e digital</title>
-    <link rel="stylesheet" href="styles.css?v=20261201-2" />
-    <script src="script.js?v=20261201-2" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261201-3" />
+    <script src="script.js?v=20261201-3" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -453,10 +453,22 @@
             <button
               type="button"
               role="tab"
-              id="site-tab-buscador"
+              id="site-tab-matriculas"
               aria-selected="true"
               aria-controls="site-panel"
               class="site-tab is-active"
+              data-site="matriculas"
+            >
+              Matrículas 2027
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="site-tab-buscador"
+              aria-selected="false"
+              aria-controls="site-panel"
+              class="site-tab"
+              tabindex="-1"
               data-site="buscador"
             >
               Buscador de Gigantes
@@ -485,42 +497,29 @@
             >
               Foour Lead
             </button>
-            <button
-              type="button"
-              role="tab"
-              id="site-tab-matriculas"
-              aria-selected="false"
-              aria-controls="site-panel"
-              class="site-tab"
-              tabindex="-1"
-              data-site="matriculas"
-            >
-              Matrículas 2027
-            </button>
           </div>
           <div
             class="site-feature reveal"
             id="site-panel"
             role="tabpanel"
-            aria-labelledby="site-tab-buscador"
+            aria-labelledby="site-tab-matriculas"
             tabindex="0"
           >
             <div class="site-feature-copy">
-              <p class="site-type" id="site-type">Plataforma de talentos</p>
-              <h3 id="site-name">Buscador de Gigantes</h3>
+              <p class="site-type" id="site-type">Campanha educacional &amp; experiência interativa</p>
+              <h3 id="site-name">Matrículas 2027 · Colégio Viva</h3>
               <p id="site-description">
-                Um espaço do Colégio Viva para apresentar oportunidades e
-                aproximar profissionais do processo de cadastro.
+                Uma campanha que convida alunos a imaginar suas profissões futuras. O site reúne essas histórias, abre a participação do público e recebe contatos de famílias interessadas em matrícula.
               </p>
               <ul class="site-points" id="site-points">
-                <li>Apresentação do programa</li>
-                <li>Vagas e áreas de atuação</li>
-                <li>Caminho para o cadastro</li>
+                <li>Campanha e histórias dos alunos</li>
+                <li>Cadastro para participar da experiência</li>
+                <li>Contato para matrículas 2027</li>
               </ul>
               <a
                 class="button button-lime"
                 id="site-link"
-                href="https://buscadordegigantes.com.br"
+                href="https://matriculas2027.pages.dev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 >Visitar site <span aria-hidden="true">↗︎</span></a
@@ -533,26 +532,54 @@
               <div class="browser-shell">
                 <div class="browser-top">
                   <span class="browser-dots"><i></i><i></i><i></i></span
-                  ><span id="site-url">buscadordegigantes.com.br</span
+                  ><span id="site-url">www.matriculas2027.com.br</span
                   ><span class="browser-open" aria-hidden="true">↗︎</span>
                 </div>
                 <img
                   id="site-desktop"
-                  src="assets/sites/buscador-desktop.png"
-                  alt="Página inicial do Buscador de Gigantes em desktop"
+                  src="assets/sites/matriculas-2027-desktop.png"
+                  alt="Página inicial de Matrículas 2027 em desktop"
                 />
               </div>
               <div class="phone-shell">
                 <span class="phone-notch"></span
                 ><img
                   id="site-mobile"
-                  src="assets/sites/buscador-mobile.png"
-                  alt="Página inicial do Buscador de Gigantes em celular"
+                  src="assets/sites/matriculas-2027-mobile.png"
+                  alt="Página inicial de Matrículas 2027 em celular"
                 />
               </div>
             </div>
           </div>
           <div class="mobile-sites" aria-label="Outros sites desenvolvidos">
+            <article class="site-feature mobile-site reveal">
+              <div class="site-feature-copy">
+                <p class="site-type">Plataforma de talentos</p>
+                <h3>Buscador de Gigantes</h3>
+                <p>Um espaço do Colégio Viva para apresentar oportunidades e aproximar profissionais do processo de cadastro.</p>
+                <ul class="site-points">
+                  <li>Apresentação do programa</li>
+                  <li>Vagas e áreas de atuação</li>
+                  <li>Caminho para o cadastro</li>
+                </ul>
+                <a class="button button-lime" href="https://buscadordegigantes.com.br" target="_blank" rel="noopener noreferrer">Visitar site <span aria-hidden="true">↗︎</span></a>
+                <p class="preview-note">Prévia do site publicado. O botão abre a experiência completa.</p>
+              </div>
+              <div class="site-preview" aria-label="Prévia em desktop e celular do Buscador de Gigantes">
+                <div class="browser-shell">
+                  <div class="browser-top">
+                    <span class="browser-dots"><i></i><i></i><i></i></span>
+                    <span>buscadordegigantes.com.br</span>
+                    <span class="browser-open" aria-hidden="true">↗︎</span>
+                  </div>
+                  <img src="assets/sites/buscador-desktop.png" alt="Página inicial do Buscador de Gigantes em desktop" loading="lazy" />
+                </div>
+                <div class="phone-shell">
+                  <span class="phone-notch"></span>
+                  <img src="assets/sites/buscador-mobile.png" alt="Página inicial do Buscador de Gigantes em celular" loading="lazy" />
+                </div>
+              </div>
+            </article>
             <article class="site-feature mobile-site reveal">
               <div class="site-feature-copy">
                 <p class="site-type">Narrativa cultural &amp; votação</p>
@@ -606,34 +633,6 @@
                 <div class="phone-shell">
                   <span class="phone-notch"></span>
                   <img src="assets/sites/foour-mobile.png" alt="Página inicial do Foour Lead em celular" loading="lazy" />
-                </div>
-              </div>
-            </article>
-            <article class="site-feature mobile-site reveal">
-              <div class="site-feature-copy">
-                <p class="site-type">Campanha educacional &amp; experiência interativa</p>
-                <h3>Matrículas 2027 · Colégio Viva</h3>
-                <p>Uma campanha que convida alunos a imaginar suas profissões futuras. O site reúne essas histórias, abre a participação do público e recebe contatos de famílias interessadas em matrícula.</p>
-                <ul class="site-points">
-                  <li>Campanha e histórias dos alunos</li>
-                  <li>Cadastro para participar da experiência</li>
-                  <li>Contato para matrículas 2027</li>
-                </ul>
-                <a class="button button-lime" href="https://matriculas2027.pages.dev/" target="_blank" rel="noopener noreferrer">Visitar site <span aria-hidden="true">↗︎</span></a>
-                <p class="preview-note">Prévia do site publicado. O botão abre a experiência completa.</p>
-              </div>
-              <div class="site-preview" aria-label="Prévia em desktop e celular de Matrículas 2027">
-                <div class="browser-shell">
-                  <div class="browser-top">
-                    <span class="browser-dots"><i></i><i></i><i></i></span>
-                    <span>matriculas2027.pages.dev</span>
-                    <span class="browser-open" aria-hidden="true">↗︎</span>
-                  </div>
-                  <img src="assets/sites/matriculas-2027-desktop.png" alt="Página inicial de Matrículas 2027 em desktop" loading="lazy" />
-                </div>
-                <div class="phone-shell">
-                  <span class="phone-notch"></span>
-                  <img src="assets/sites/matriculas-2027-mobile.png" alt="Página inicial de Matrículas 2027 em celular" loading="lazy" />
                 </div>
               </div>
             </article>
